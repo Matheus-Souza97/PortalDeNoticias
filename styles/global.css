@@ -22,6 +22,7 @@
 }
 
 body {
+  overflow-x: hidden;
   font: var(--text);
   color: var(--text-color-primary);
   background-color: var(--bg-color);
@@ -44,6 +45,8 @@ img {
   max-width: 100%;
 }
 .container {
+  position: relative;
+  left: 0;
   max-width: 375px;
   padding-inline: 32px;
   /*margin-inline-start: auto;*/
@@ -102,6 +105,8 @@ main {
 @media (width >= 80em) {
 
   .container {
+  position: relative;
+  left: 0;
   max-width: 1280px;
   padding-inline: 32px;
   /*margin-inline-start: auto;*/

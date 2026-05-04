@@ -21,9 +21,12 @@ section header {
 }
 
 #featured {
+  position: relative;
+  left: -2rem;
   width: 360px;
   height: 1400px;
   display: block;
+  
   & img {
     height: 100%;
     object-fit: cover;
@@ -77,13 +80,17 @@ section header {
 }
 
 #weekly {
+  width: 362px;
   position: absolute;
   display: grid;
   top: 1400px;
-  margin-left: 3rem;
+  left: 0.3rem;
+  
   
   figure {
     position: relative;
+    left: 0;
+    margin-left: .7rem;
 
     .content-tag {
       position: absolute;
@@ -108,9 +115,10 @@ section header {
 }
 
 #ia {
+  width: 362px;
   position: absolute;
-  top: 2760px;
-  margin-left: 3rem;
+  top: 2765px;
+  margin-left: 0.3rem;
 
   img {
     border-radius: 2px;
@@ -122,16 +130,20 @@ section header {
     margin-block: 8px 4px;
   }
 
+  article {  
+    padding-inline: 1rem;
+  }
   .container-article{
-    width: 328px;
+    width: 362px;
     height: 164px;
+    margin-left: .3rem;
     & h3 {
-      margin-left: .75rem;
+      margin-left: 0.3rem;
       font-size: 1rem;
-      width: 232px;
+      width: 250px;
     }
     & p {
-      margin-left: .75rem;
+      margin-left: .5rem;
       font-size: 0.875rem;
       position: relative;
       top: -50px;
@@ -163,8 +175,8 @@ aside {
   position: absolute;
   top: 3682px;
   margin-top: 4rem;
-  left: 2rem;
-  width: 328px;
+  left: .3rem;
+  width: 362px;
   height: 189px;
   img {
     border-radius: 4px;
@@ -173,8 +185,9 @@ aside {
 
 #more {
   position: absolute;
+  width: 362px;
   top: 3936px;
-  left: 2rem;
+  left: 0.3rem;
   margin-top: 32px;
   h3 {
     margin-top: 8px;
@@ -190,6 +203,8 @@ aside {
 @media (width >= 80em) {
 
   #featured {
+    position: relative;
+    left: 0;
     width: 1216px;
     height: 435px;
     display: grid;
@@ -234,6 +249,7 @@ aside {
   }
 
   #weekly {
+    width: 1200px;
     position: absolute;
     top: 0;
     margin-left: 0;
@@ -265,8 +281,9 @@ aside {
 
   #ia {
     position: absolute;
-    top: 334px;
-    left: -48px;
+    width: 705px;
+    top: 320px;
+    left: 0px;
     grid-area: ia;
     img {
       border-radius: 2px;
@@ -302,7 +319,7 @@ aside {
   
     .article-img {
       position: relative;
-      right: 0;
+      right: 1rem;
       width: 176px;
       height: 176px;
     }
@@ -315,7 +332,7 @@ aside {
 #ads {
   width: 488px;
   height: 280px;
-  left: 759px;
+  left: 768px;
   
   position: absolute;
   top: 895px;
@@ -326,8 +343,9 @@ aside {
 
 #more {
   position: absolute;
-  top: 1207px;
-  left: 759px;
+  width: 490px;
+  top: 1239px;
+  left: 768px;
   margin-top: 32px;
   h3 {
     margin-top: 8px;
