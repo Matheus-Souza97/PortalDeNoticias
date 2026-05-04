@@ -8,7 +8,7 @@
 }
 
 .grid-cols-2 {
-  grid-template-columns: 1fr 1fr;
+  display: grid;
 }
 
 .gap-16 {
@@ -20,6 +20,8 @@
 }
 
 .text-2xl {
+  width: 296px;
+  height: 96px;
   font: var(--h1);
 }
 
@@ -29,8 +31,33 @@
 
 .text-lg {
   font: var(--h3);
+  margin-left: 0.75rem;
 }
 
 .text-sm {
   font: var(--text-sm);
+}
+.margin-bonttom2 {
+  margin-bottom: 2rem;
+}
+
+@media (width >= 80em) {
+  .grid-cols-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .text-2xl {
+    width: 560px;
+    height: 96px;
+    font: var(--h1);
+  }
+
+  .text-lg {
+    font: var(--h3);
+    margin-left: 0;  
+  }
+
+  .margin-bonttom2 {
+  margin-bottom: .75rem;
+}
 }
